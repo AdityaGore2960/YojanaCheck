@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# YojanaCheck
-=======
 # YojanaCheck — Government Scheme Eligibility System
 
 Upload documents (income certificate, Aadhaar, etc.) and check eligibility for government schemes automatically using OCR, RAG, and an LLM.
