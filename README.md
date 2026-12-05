@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # YojanaCheck
 =======
 # YojanaCheck — Government Scheme Eligibility System
@@ -77,4 +78,3 @@ npm install
 npm run dev
 ```
 Runs at http://localhost:5173
->>>>>>> 1f533fd (initial commit)
