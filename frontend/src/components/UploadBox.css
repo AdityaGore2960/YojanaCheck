@@ -1,0 +1,104 @@
+/* Styles for the UploadBox component */
+
+.upload-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.upload-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1a3c5e;
+  margin: 0;
+}
+
+/* Reuse the same form-group style from EligibilityPage */
+.upload-box .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.upload-box .form-group label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.upload-box .form-group select,
+.upload-box .form-group input[type="file"] {
+  padding: 0.5rem;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Preview thumbnail for image files */
+.image-preview {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.upload-button {
+  padding: 0.7rem;
+  font-size: 1rem;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-button:disabled {
+  background-color: #81c784;
+  cursor: not-allowed;
+}
+
+/* List of successfully uploaded documents */
+.uploaded-list {
+  border-top: 1px solid #eee;
+  padding-top: 0.75rem;
+}
+
+.uploaded-list h3 {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 0 0 0.5rem 0;
+}
+
+.uploaded-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.uploaded-list ul li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+
+.error-text {
+  color: #c62828;
+  font-size: 0.9rem;
+  margin: 0;
+}
+

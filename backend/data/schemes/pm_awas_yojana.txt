@@ -1,0 +1,23 @@
+# SAMPLE DATA - Pradhan Mantri Awas Yojana (PMAY) Guidelines
+Scheme Identifier: pm_awas_yojana
+Scheme Title: Pradhan Mantri Awas Yojana - Housing for All (Gramin and Urban)
+
+1. Overview and Target Beneficiaries:
+Pradhan Mantri Awas Yojana aims to provide pucca (permanent) houses with basic amenities to all homeless households and those living in kutcha and dilapidated houses in rural and urban areas.
+
+2. Annual Income Limit:
+For Economically Weaker Section (EWS) applicants, the annual household income limit is Rs. 3,00,000 (Three Lakh Rupees) per annum. Households having annual earnings greater than Rs. 3,00,000 are not eligible for the standard EWS housing assistance grant.
+
+3. Age Criteria:
+The applicant applying as the head of the beneficiary family must be at least 18 years of age. There is no upper age limit. Minor individuals cannot apply as head of household.
+
+4. Required Documents:
+- Aadhaar Card of the applicant and spouse (mandatory)
+- Income Certificate confirming annual family earnings below the threshold
+- Land ownership deed, Patta document, or land allotment letter for house construction
+- Bank passbook showing active bank account with IFSC code
+- Self-declaration affidavit confirming the family owns no pucca house anywhere in India
+
+5. Document Validity and Certification Rules:
+The Income Certificate must have been issued within the preceding 6 months by an authorized Revenue Inspector or Tehsildar. Land documents must be free from encumbrances, registered in the name of the applicant or jointly with their spouse.
+

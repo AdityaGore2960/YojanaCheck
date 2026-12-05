@@ -1,0 +1,22 @@
+# SAMPLE DATA - Ayushman Bharat Pradhan Mantri Jan Arogya Yojana Guidelines
+Scheme Identifier: ayushman_bharat
+Scheme Title: Ayushman Bharat - PM-JAY Health Protection Scheme
+
+1. Overview and Target Beneficiaries:
+Ayushman Bharat PM-JAY provides health insurance coverage of up to Rs. 5,00,000 per family per year for secondary and tertiary healthcare hospitalizations to poor, deprived rural families and identified occupational categories of urban workers.
+
+2. Annual Income Limit:
+To be eligible under the state health protection criteria, the annual household income must not exceed Rs. 5,00,000 (Five Lakh Rupees) per annum. Households having annual earnings higher than Rs. 5,00,000 do not qualify for free public health coverage under this scheme.
+
+3. Age Criteria:
+There are no age restrictions under this scheme. Any individual from age 0 (newborns) up to senior citizens without upper limit is eligible as long as the family is enrolled in the beneficiary database.
+
+4. Required Documents:
+- Aadhaar Card of the primary beneficiary and every individual family member
+- Ration Card (Priority Household, NFSA, or Antyodaya Anna Yojana ration card)
+- Income Certificate or BPL verification document
+- Mobile number linked with Aadhaar card for OTP verification at empaneled hospitals
+
+5. Document Validity and Certification Rules:
+The Ration Card must be active and must reflect all individual family members claiming hospital admission benefits. The Income Certificate must be authenticated by the Sub-Divisional Officer (SDO) or local municipal executive and should be renewed annually.
+

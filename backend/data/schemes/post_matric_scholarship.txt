@@ -1,0 +1,24 @@
+# SAMPLE DATA - Post-Matric Scholarship Scheme Guidelines
+Scheme Identifier: post_matric_scholarship
+Scheme Title: Post-Matric Scholarship for Higher Education
+
+1. Overview and Target Beneficiaries:
+The Post-Matric Scholarship is intended to provide financial assistance to eligible students pursuing post-matriculation or post-secondary education in recognized schools, colleges, and universities across India.
+
+2. Annual Income Limit:
+The total annual family income from all sources must not exceed Rs. 2,50,000 (Two Lakh Fifty Thousand Rupees) per annum. An applicant whose household income exceeds this ceiling of Rs. 2,50,000 is not eligible for scholarship disbursement.
+
+3. Age Criteria:
+The applicant must be at least 15 years old at the start of the academic year. The upper age limit is 30 years as on the application deadline. Candidates below 15 years or older than 30 years cannot apply.
+
+4. Required Documents:
+- Government-issued Income Certificate reflecting annual household income
+- Aadhaar Card of the student
+- Marksheet or transcript of the previous qualifying examination (minimum 50% marks)
+- Caste or Category Certificate (applicable for reserved category applicants)
+- Current college admission receipt and student ID card
+- Bank passbook copy linked with Aadhaar
+
+5. Document Validity and Certification Rules:
+The Income Certificate must have been issued by a competent revenue authority, such as the Tehsildar, Revenue Divisional Officer (RDO), or Sub-Divisional Magistrate (SDM). The income certificate must have been issued within the last 12 months (valid for the current academic financial year). Certificates older than one year will be rejected.
+

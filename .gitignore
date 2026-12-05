@@ -1,0 +1,52 @@
+
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Python
+# =====================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# =====================================
+# Node.js
+# =====================================
+node_modules/
+
+# Frontend build output
+dist/
+build/
+
+# =====================================
+# Generated data and user uploads
+# =====================================
+uploads/*
+!uploads/.gitkeep
+
+# ChromaDB generated database
+backend/data/chroma_db/
+
+# =====================================
+# Logs and testing
+# =====================================
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# =====================================
+# IDE and operating system
+# =====================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

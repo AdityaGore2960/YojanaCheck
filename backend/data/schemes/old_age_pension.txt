@@ -1,0 +1,23 @@
+# SAMPLE DATA - National Old Age Pension Scheme Guidelines
+Scheme Identifier: old_age_pension
+Scheme Title: Indira Gandhi National Old Age Pension Scheme (IGNOAPS)
+
+1. Overview and Target Beneficiaries:
+The National Old Age Pension Scheme provides monthly social security pensions to impoverished elderly citizens who lack sufficient independent income or familial financial support.
+
+2. Annual Income Limit:
+The total annual income of the elderly applicant, including combined family income, must not exceed Rs. 1,00,000 (One Lakh Rupees) per annum. The income limit is strictly enforced; applicants with household income exceeding Rs. 1,00,000 will be deemed not eligible.
+
+3. Age Criteria:
+The applicant must have completed at least 60 years of age on the date of submitting the pension application. There is no maximum or upper age limit. Anyone aged 60 or above who meets the poverty criteria qualifies.
+
+4. Required Documents:
+- Recognized Age Proof document (Voter ID card, School Leaving Certificate, or Birth Certificate)
+- Aadhaar Card of the applicant
+- Income Certificate issued by the competent revenue officer
+- Active Bank Passbook copy (savings bank account with Aadhaar seeding for Direct Benefit Transfer)
+- Recent passport-sized photograph
+
+5. Document Validity and Certification Rules:
+The Income Certificate must be verified by the local Panchayat Secretary, Municipal Commissioner, or Tehsildar and must be valid for the current financial year. The Age Proof document must explicitly record the full date of birth or age verified by an authorized medical board if official birth records are absent.
+

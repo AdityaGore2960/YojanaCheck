@@ -1,0 +1,130 @@
+/* Styles for the DocItem component (one row in the uploaded-documents list) */
+
+.doc-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #eee;
+}
+
+/* Row: badge + filename + action button */
+.doc-item-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.doc-type-badge {
+  font-size: 0.75rem;
+  background-color: #e3f2fd;
+  color: #1565c0;
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.doc-name {
+  flex: 1;
+  font-size: 0.9rem;
+  color: #333;
+  word-break: break-all;
+}
+
+/* "Read Document" button */
+.read-btn {
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  background-color: #1a3c5e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.read-btn:disabled {
+  background-color: #7a9bbf;
+  cursor: not-allowed;
+}
+
+/* "Extract Fields" button */
+.extract-btn {
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  background-color: #0d8a72;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.extract-btn:disabled {
+  background-color: #80c4b8;
+  cursor: not-allowed;
+}
+
+/* "Show / Hide Text" toggle button */
+.toggle-btn {
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  background-color: #e8edf2;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.doc-error {
+  font-size: 0.85rem;
+  color: #c62828;
+  margin: 0;
+}
+
+/* Collapsible OCR result panel */
+.ocr-result {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.ocr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Confidence badge — colour reflects quality */
+.confidence-badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.badge-green  { background-color: #e8f5e9; color: #2e7d32; }
+.badge-yellow { background-color: #fff8e1; color: #f57f17; }
+.badge-red    { background-color: #ffebee; color: #c62828; }
+
+/* Scrollable monospace text box */
+.ocr-text {
+  font-family: "Courier New", monospace;
+  font-size: 0.82rem;
+  color: #333;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 200px;
+  overflow-y: auto;
+  margin: 0;
+  line-height: 1.5;
+}
+

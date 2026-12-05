@@ -1,0 +1,148 @@
+/* SchemeSelectPage — clean, white screen, small rectangular cards */
+.white-page-wrapper {
+  background-color: #ffffff;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.scheme-content-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.section-intro-row {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 0.75rem;
+}
+
+.section-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.2rem;
+}
+
+.section-subtext {
+  font-size: 0.88rem;
+  color: #6b7280;
+}
+
+/* Rectangular Small Cards */
+.schemes-rectangular-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.scheme-rect-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.scheme-rect-card:hover {
+  border-color: #9ca3af;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.rect-card-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rect-header-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.rect-scheme-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.rect-criteria-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #1f2937;
+  background-color: #f3f4f6;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+}
+
+.rect-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  color: #4b5563;
+}
+
+.rect-meta-sep {
+  color: #d1d5db;
+}
+
+.rect-meta-item strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* Action button */
+.rect-action-col {
+  margin-left: 1.25rem;
+  flex-shrink: 0;
+}
+
+.rect-select-btn {
+  background-color: #111827;
+  color: #ffffff;
+  border: 1px solid #111827;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.55rem 1.35rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rect-select-btn:hover {
+  background-color: #374151;
+  border-color: #374151;
+}
+
+.error-banner {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 0.85rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .scheme-rect-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+  .rect-action-col {
+    margin-left: 0;
+    width: 100%;
+  }
+  .rect-select-btn {
+    width: 100%;
+  }
+}

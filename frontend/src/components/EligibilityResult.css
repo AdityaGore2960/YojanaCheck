@@ -1,0 +1,120 @@
+/* Styles for the final EligibilityResult component */
+
+.eligibility-result-card {
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Big Status Banner */
+.result-banner {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.result-banner.eligible {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.result-banner.not-eligible {
+  background-color: #c62828;
+  color: #ffffff;
+}
+
+.result-banner-title {
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.result-badge {
+  font-size: 0.8rem;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+}
+
+.result-body {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.section-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #1a3c5e;
+  margin: 0 0 0.5rem 0;
+}
+
+.reasons-list,
+.missing-docs-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.reasons-list li {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  color: #333333;
+}
+
+.missing-docs-list li {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  color: #d32f2f;
+  font-weight: 500;
+}
+
+/* Expandable Why? / Source Rules section */
+.why-section {
+  border-top: 1px solid #eeeeee;
+  padding-top: 0.75rem;
+}
+
+.why-toggle-btn {
+  background: none;
+  border: none;
+  color: #1565c0;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.why-toggle-btn:hover {
+  text-decoration: underline;
+}
+
+.source-rules-list {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.source-chunk {
+  background-color: #f8f9fa;
+  border-left: 3px solid #1a3c5e;
+  padding: 0.65rem 0.85rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  color: #444444;
+  white-space: pre-wrap;
+  line-height: 1.4;
+  font-family: inherit;
+}
+

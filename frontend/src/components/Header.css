@@ -1,0 +1,126 @@
+/* Top Header styles with clean white background and clear spacing */
+.app-top-header {
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 2.25rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.header-brand-block {
+  max-width: 800px;
+  margin: 0 auto 1.5rem;
+  padding: 0 1rem;
+}
+
+.header-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35rem;
+}
+
+.header-subtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  font-weight: 400;
+}
+
+/* Stepper Track */
+.header-stepper-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+.stepper-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 9999px;
+  padding: 0.45rem 1.25rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.stepper-step-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.step-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.badge-current {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+.badge-completed {
+  background-color: #15803d;
+  color: #ffffff;
+}
+
+.badge-upcoming {
+  background-color: #f3f4f6;
+  color: #6b7280;
+  border: 1px solid #e5e7eb;
+}
+
+.step-text {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.step-text.text-current {
+  color: #111827;
+  font-weight: 700;
+}
+
+.step-text.text-completed {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.step-arrow {
+  color: #9ca3af;
+  font-size: 1.1rem;
+  margin-left: 0.25rem;
+}
+
+@media (max-width: 600px) {
+  .header-title {
+    font-size: 1.75rem;
+  }
+  .header-subtitle {
+    font-size: 0.95rem;
+  }
+  .stepper-track {
+    border-radius: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media print {
+  .app-top-header {
+    padding-top: 1rem;
+  }
+  .header-stepper-wrap {
+    display: none;
+  }
+}
+
